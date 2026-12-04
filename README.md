@@ -1,14 +1,20 @@
-<h1 align="center">Rahul Kumar</h1>
-<p align="center"><strong>Backend &amp; Full-Stack Software Engineer</strong></p>
+<h1 align="center">Rahul Kumar · Backend, Full Stack &amp; GenAI</h1>
+<p align="center"><strong>Software Engineer</strong></p>
 <p align="center">
   <a href="https://razrahul.netlify.app/">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/rahulkumar-razrahul/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:razrahuleee@gmail.com">Email</a>
 </p>
 
-I build REST APIs and the React applications that use them. My work includes education portals, role-based admin tools, and database-backed workflows in Node.js and MySQL. I also build document question answering with Python and retrieval-augmented generation (RAG).
+I build Node.js APIs and React applications for education portals and role-based admin tools. My GenAI work uses Python and retrieval-augmented generation (RAG) to answer questions from PDFs with source references.
 
 ## Selected engineering work
+
+### Generative AI (GenAI) · RAG document assistant
+
+Built a question-answering pipeline for multi-page PDFs. It parses and chunks documents, indexes embeddings in ChromaDB, and uses LangChain to retrieve relevant passages for answers with page references.
+
+**Python · LangChain · ChromaDB · LLM APIs**
 
 ### BSMEB · Student verification and certificate workflows
 
@@ -22,10 +28,6 @@ Contributed responsive React registration and training interfaces and Node.js AP
 
 Built Node.js and MongoDB workflows for organizing content by company and project, with separate permissions for content creators and administrators.
 
-### AI document assistant · RAG
-
-Built a Python pipeline that parses PDFs, splits them into passages, and indexes embeddings in ChromaDB. Used LangChain to retrieve relevant passages and ground answers in document text with page references.
-
 ## Public code samples
 
 - **Task Manager** · React, FastAPI, and MySQL application with validated API requests, paginated search, status filtering, and soft deletion. [Repository](https://github.com/razrahul/Task-Manager-Web-Application)
@@ -35,6 +37,6 @@ Built a Python pipeline that parses PDFs, splits them into passages, and indexes
 
 - **Backend and data** · TypeScript, Node.js, Express, REST APIs, RBAC, MySQL, MongoDB, Redis
 - **Full stack and delivery** · React, Next.js, Docker, AWS EC2
-- **Applied AI** · Python, FastAPI, LangChain, ChromaDB, embeddings, RAG
+- **Applied GenAI** · Python, FastAPI, LangChain, ChromaDB, vector embeddings, LLM APIs, RAG
 
-Open to senior backend and full-stack roles, including teams building AI-enabled products. [Connect on LinkedIn](https://www.linkedin.com/in/rahulkumar-razrahul/).
+Open to senior backend and full-stack roles, including teams building GenAI products. [Connect on LinkedIn](https://www.linkedin.com/in/rahulkumar-razrahul/).
