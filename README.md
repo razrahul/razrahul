@@ -6,43 +6,35 @@
   <a href="mailto:razrahuleee@gmail.com">Email</a>
 </p>
 
-I build APIs and data-backed web applications with TypeScript, Node.js, and React. My work spans operational dashboards, role-based admin tools, and document Q&A with retrieval-augmented generation (RAG).
+I build REST APIs and the React applications that use them. My work includes education portals, role-based admin tools, and database-backed workflows in Node.js and MySQL. I also build document question answering with Python and retrieval-augmented generation (RAG).
 
-## Featured projects
+## Selected engineering work
 
-### ServicePulse — Operations dashboard
+### BSMEB · Student verification and certificate workflows
 
-Explore service traffic, errors, latency, and cost from one dashboard. I built an Express API and a React UI with multi-service filtering. The API calculates error rates from total requests and errors, with tests covering aggregation, filtering, and rate limiting.
+Built React admin tools and Node.js/Express APIs for student verification. Tuned MySQL lookups with composite indexes and implemented role-based access using JWTs. Built certificate and marksheet print workflows with server-side PDF generation, Redis caching, reprint permissions, and audit logs.
 
-**React · TypeScript · Express** · [Code and setup](https://github.com/razrahul/safeAi)
+### BIPARD · Government training portal
 
-<a href="https://github.com/razrahul/safeAi"><img src="./assets/servicepulse-preview.png" alt="ServicePulse dashboard showing usage metrics, a reliability insight, and a per-service breakdown" width="940"></a>
+Contributed responsive React registration and training interfaces and Node.js APIs backed by MySQL for trainee records, course schedules, and attendance. [Public portal](https://bipard.bihar.gov.in/)
 
-*Dashboard preview using the project’s sample dataset.*
+### Multi-company publishing platform
 
-### Task Manager — Task workflow with searchable lists
+Built Node.js and MongoDB workflows for organizing content by company and project, with separate permissions for content creators and administrators.
 
-Create and update tasks, filter by status, and search across paginated results. I built a FastAPI backend with validated requests and soft deletion, backed by MySQL and a React interface.
+### AI document assistant · RAG
 
-**React · FastAPI · SQLAlchemy · MySQL** · [Code, setup, and API](https://github.com/razrahul/Task-Manager-Web-Application)
+Built a Python pipeline that parses PDFs, splits them into passages, and indexes embeddings in ChromaDB. Used LangChain to retrieve relevant passages and ground answers in document text with page references.
 
-### Unique Visitor Counter — Redis-backed analytics
+## Public code samples
 
-Track unique views and show the totals in a React dashboard. An Express API uses Redis sets to deduplicate view events and calculate the counts. The services run together with Docker Compose.
-
-**React · Express · Redis · Docker Compose** · [Code](https://github.com/razrahul/Unique_count_visitor) · [Docker setup](https://github.com/razrahul/Unique_count_visitor/blob/main/DOCKER.md)
-
-## Professional projects
-
-- **BIPARD training portal** — Contributed React interfaces, Node.js APIs, and MySQL-backed workflows for staff managing training portal content. [Public portal](https://bipard.bihar.gov.in/)
-- **Certificate printing and reprints** — Built certificate and marksheet lookup by roll or registration number and implemented role-based access for staff handling print requests.
-- **Multi-company publishing** — Built editorial workflows that organize blogs by company and project, with distinct roles for creators and administrators.
-- **AI document assistant** — Built a Python RAG workflow for answering questions from documents and connected it to the app through a Node.js backend.
+- **Task Manager** · React, FastAPI, and MySQL application with validated API requests, paginated search, status filtering, and soft deletion. [Repository](https://github.com/razrahul/Task-Manager-Web-Application)
+- **Unique Visitor Counter** · React and Express app that uses Redis sets to deduplicate views and count unique visits. [Repository](https://github.com/razrahul/Unique_count_visitor) · [Docker Compose setup](https://github.com/razrahul/Unique_count_visitor/blob/main/DOCKER.md)
 
 ## Technical focus
 
-- **Backend and data** — TypeScript, Node.js, Express, REST APIs, MySQL, MongoDB, PostgreSQL, Redis
-- **Frontend and delivery** — React, Next.js, Docker, automated API and data tests
-- **Applied AI** — Python, LLM APIs, embeddings, and retrieval-augmented generation
+- **Backend and data** · TypeScript, Node.js, Express, REST APIs, RBAC, MySQL, MongoDB, Redis
+- **Full stack and delivery** · React, Next.js, Docker, AWS EC2
+- **Applied AI** · Python, FastAPI, LangChain, ChromaDB, embeddings, RAG
 
-Open to senior backend and full-stack engineering roles. [Get in touch on LinkedIn](https://www.linkedin.com/in/rahulkumar-razrahul/).
+Open to senior backend and full-stack roles, including teams building AI-enabled products. [Connect on LinkedIn](https://www.linkedin.com/in/rahulkumar-razrahul/).
